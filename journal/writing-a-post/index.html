@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How articles are published here — Niranjan Ekshinge</title>
+<meta name="description" content="A quick reference for the Markdown format and zero-dependency Node.js workflow that powers this journal.">
+<meta name="theme-color" content="#141517" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3f2eb" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How articles are published here — Niranjan Ekshinge">
+<meta property="og:description" content="A quick reference for the Markdown format and zero-dependency Node.js workflow that powers this journal.">
+<meta property="og:url" content="https://niranjanekshingee.github.io/niranjan-portfolio/journal/writing-a-post/">
+<meta property="og:image" content="https://niranjanekshingee.github.io/niranjan-portfolio/assets/hero-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://niranjanekshingee.github.io/niranjan-portfolio/journal/writing-a-post/">
+<link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<script>(function(){try{var t=localStorage.getItem('theme');document.documentElement.dataset.theme=t==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}})();</script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body class="">
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="hd-left">
+    <span class="live-clock" id="pune-clock" title="Local time in Pune, India">IST --:--</span>
+    <a class="hd-mail" href="mailto:niranjanekshingee.en@gmail.com">niranjanekshingee.en@gmail.com</a>
+  </div>
+  <a class="hd-brand" href="../../index.html">NIRANJAN EKSHINGE</a>
+  <div class="hd-right">
+    <div class="inline-menu" id="inline-menu">
+      <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="nav-panel">[ <span class="menu-label">MENU</span> ]</button>
+      <nav id="nav-panel" class="nav-inline" aria-label="Primary">
+        <a href="../../index.html">HOME</a><a href="../../about/index.html">ABOUT</a><a href="../../journal/index.html" aria-current="page">• JOURNAL</a><a href="../../photography/index.html">PHOTOS</a><a href="../../projects/index.html">PROJECTS</a><a href="../../contact/index.html">CONTACT</a>
+      </nav>
+    </div>
+    <a class="hd-contact" href="../../contact/index.html">[ CONTACT ↗ ]</a>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme"><svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+  </div>
+</header>
+
+<main id="main" class="main-boxed">
+<div class="post-shell">
+  <a class="back-link" href="../../journal/index.html">[ ← BACK TO JOURNAL ]</a>
+  <article class="prose post">
+    <header class="post-head">
+      <p class="meta"><span class="tag-pill">TUTORIALS</span><time datetime="2026-12-20">20 DECEMBER 2026</time><span>1 MIN READ</span></p>
+      <h1>How articles are published here</h1>
+      <p class="post-summary">A quick reference for the Markdown format and zero-dependency Node.js workflow that powers this journal.</p>
+    </header>
+    
+    <p>Every article on this site starts as a plain Markdown file inside <code>content/journal/</code>. Running <code>node build.js</code> compiles the entire site into static HTML inside <code>dist/</code>.</p>
+<h2>Supported formatting</h2>
+<ul><li><strong>Bold</strong>, <em>italic</em>, and <code>inline code</code></li><li><a href="https://github.com/niranjanekshingee" target="_blank" rel="noopener noreferrer">External links</a> that open safely in a new tab</li><li>Headings (<code>##</code>, <code>###</code>), bullet lists, numbered lists, blockquotes, and horizontal rules</li><li>Fenced code blocks with language labels</li></ul>
+<blockquote><p>Plain text files stay fast to write, easy to version with Git, and portable to any static host.</p></blockquote>
+
+<div class="code-block"><span class="code-lang">javascript</span><button class="copy-code" type="button" aria-label="Copy code">[ COPY ]</button><pre><code class="language-javascript">// Build the entire site with zero packages installed
+node build.js</code></pre></div>
+
+<h2>Frontmatter options</h2>
+<p>Each post begins with a small YAML header containing <code>title</code>, <code>category</code>, <code>date</code>, <code>summary</code>, and optional <code>cover</code> and <code>draft</code> fields. Set <code>draft: no</code> (or remove the line) when a piece is finished.</p>
+  </article>
+  <nav class="post-nav" aria-label="More articles">
+    <span></span>
+    <a class="post-nav-link next" href="../../journal/dreambuild-notes/index.html"><span>NEXT →</span><strong>Building DreamBuild AI</strong></a>
+  </nav>
+</div>
+<section class="inner-sub">
+  <div class="hairline-meta"><span>KEEP READING</span><span>RELATED</span></div>
+  <div class="j-list"><article class="j-row reveal" data-cat="Projects and Experiments" data-text="building dreambuild ai projects and experiments an early overview of an interactive house price and construction cost estimator with a five-module home-planning suite. **dreambuild ai** is an interactive house price and construction cost estimator paired with a five-module home-planning suite.
+
+## core stack
+
+the project is built with a lightweight front-end and node.js workflow:
+
+- **interface &amp; layout:** html, css, and javascript
+- **motion &amp; visuals:** gsap and svg
+- **tooling &amp; runtime:** node.js
+
+## what it brings together
+
+- an interactive estimator for exploring house prices and construction costs
+- a five-module home-planning suite designed to keep planning steps in one place
+
+## notes coming next
+
+i’ll expand this post with a deeper walkthrough of the estimator model, design choices behind each of the five modules, and screenshots once the next iteration is ready.">
+  <a class="j-link" href="../../journal/dreambuild-notes/index.html">
+    <span class="j-num">01</span>
+    <div class="j-main">
+      <p class="meta"><span class="tag-pill">PROJECTS AND EXPERIMENTS</span><time datetime="2026-12-28">28 DEC 2026</time><span>1 MIN READ</span><span class="tag-draft">DRAFT</span></p>
+      <h3>Building DreamBuild AI</h3>
+      <p class="j-summary">An early overview of an interactive house price and construction cost estimator with a five-module home-planning suite.</p>
+    </div>
+    <span class="j-cta">[ READ ↗ ]</span>
+  </a>
+</article></div>
+</section></main>
+
+<footer class="cinema-footer">
+  <div class="torn-edge torn-bottom" aria-hidden="true">
+  <svg viewBox="0 0 1440 44" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#0d0e11" d="M0,18 L34,29 L72,15 L112,27 L148,14 L188,28 L228,13 L268,26 L310,16 L352,29 L392,12 L434,25 L476,17 L518,28 L560,13 L602,26 L644,15 L688,29 L730,14 L772,27 L816,13 L858,26 L900,15 L942,29 L986,14 L1028,26 L1072,16 L1116,28 L1158,13 L1200,26 L1244,15 L1288,29 L1332,14 L1376,27 L1414,16 L1440,24 L1440,44 L0,44 Z"/>
+  </svg>
+</div>
+  <div class="cf-bg" aria-hidden="true">
+    <img src="../../photos/portraits/03-morning-tea.jpg" alt="" loading="lazy" decoding="async">
+    <div class="cf-scrim"></div>
+    <div class="grain-layer"></div>
+  </div>
+  <div class="cf-inner">
+    <div class="cf-top">
+      <p class="cf-eyebrow">OPEN TO CONVERSATIONS · PUNE, INDIA</p>
+      <p class="cf-script" aria-hidden="true">say hello anytime</p>
+      <h2 class="cf-title">LET’S TALK<br>IDEAS.</h2>
+      <p class="cf-sub">Engineering, AI &amp; Machine Learning, web experiments, or student collaborations.</p>
+      <div class="cf-ctas">
+        <button class="zine-btn zine-btn-lime sticker-tilt copy-email" type="button" data-email="niranjanekshingee.en@gmail.com">[ COPY EMAIL ]</button>
+        <a class="zine-btn zine-btn-ghost-dark" href="../../contact/index.html">[ CONTACT ↗ ]</a>
+      </div>
+    </div>
+
+    <div class="cf-links">
+      <nav aria-label="Footer navigation">
+        <a href="../../index.html">HOME</a><a href="../../about/index.html">ABOUT</a><a href="../../journal/index.html">JOURNAL</a><a href="../../photography/index.html">PHOTOS</a><a href="../../projects/index.html">PROJECTS</a><a href="../../contact/index.html">CONTACT</a>
+      </nav>
+      <div class="cf-social">
+        <span>FOLLOW</span>
+        <a href="https://github.com/niranjanekshingee" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+        <a href="https://www.linkedin.com/in/niranjan-ekshinge-8507a2434/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+        <a href="mailto:niranjanekshingee.en@gmail.com">EMAIL ↗</a>
+      </div>
+    </div>
+
+    <p class="cf-wordmark" aria-hidden="true">NIRANJAN EKSHINGE</p>
+
+    <div class="cf-bar">
+      <span>© 2026 NIRANJAN EKSHINGE</span>
+      <span>PUNE, INDIA</span>
+      <span>B.TECH AIML · CLASS OF 2030</span>
+    </div>
+  </div>
+</footer>
+<script src="../../app.js"></script>
+</body>
+</html>
